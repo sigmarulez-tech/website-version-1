@@ -1,0 +1,58 @@
+/* Resort Tabs Styling */
+.resort-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.resort-tab {
+  padding: 10px 30px;
+  margin: 0 10px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #868e96;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.resort-tab:hover {
+  color: #28a745;
+}
+
+.resort-tab.active {
+  color: #28a745;
+  border-bottom: 2px solid #28a745;
+}
+
+.resort-content {
+  display: none;
+  animation: fadeIn 0.5s ease;
+}
+
+.resort-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .resort-tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .resort-tab {
+    margin: 5px 0;
+    width: 100%;
+    text-align: center;
+  }
+}

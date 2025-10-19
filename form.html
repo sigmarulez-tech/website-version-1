@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book your STAY</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: linear-gradient( 68.6deg,  rgba(79,183,131,1) 14.4%, rgba(254,235,151,1) 92.7% );
+            padding: 20px;
+        }
+        .form-container {
+            max-width: 500px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 30px;
+        }
+        .form-container h2 {
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: #28a745;
+            box-shadow: 0 0 5px rgba(40, 167, 69, 0.3);
+        }
+        .form-group button {
+            width: 100%;
+            padding: 12px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .form-group button:hover {
+            background-color: #218838;
+        }
+        .form-group button:disabled {
+            background-color: #6c757d;
+            cursor: not-allowed;
+        }
+        .error {
+            color: #dc3545;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+        .success {
+            color: #28a745;
+            font-size: 14px;
+            margin-top: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .loading {
+            display: none;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #28a745;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .package-info {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 5px;
+            font-size: 12px;
+            color: #6c757d;
+        }
+        .price-display {
+            background-color: #e8f5e8;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            text-align: center;
+            font-weight: bold;
+            color: #28a745;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Book your STAY</h2>
+
+    <form id="bookingForm">
+        <div class="form-group">
+            <label for="name">Full Name: *</label>
+            <input type="text" id="name" name="name" required maxlength="50">
+            <div class="error" id="nameError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email Address: *</label>
+            <input type="email" id="email" name="email" required>
+            <div class="error" id="emailError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Phone Number: *</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required placeholder="10-digit number">
+            <div class="error" id="phoneError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="packageType">Package Type: *</label>
+            <select id="packageType" name="packageType" required>
+                <option value="">Select a package</option>
+                <option value="aditya-homestay">Aditya Homestay - ₹2,000/person</option>
+                <option value="green-valley">Green Valley - ₹2,200/person</option>
+                <option value="panther">Panther - ₹2,200/person</option>
+                <option value="into-the-forest">Into The Forest - ₹2,000/person</option>
+                <option value="9-coins-resort">9 Coins Resort - ₹2,000/person</option>
+            </select>
+            <div class="package-info">
+                <strong>Package Details:</strong><br>
+                <strong>Aditya Homestay:</strong> Boating, Kayaking, Zipline, Rafting, River Swimming<br>
+                <strong>Green Valley:</strong> Boating, Kayaking, Zipline, Rafting, River Swimming<br>
+                <strong>Panther:</strong> Boating, Kayaking, Zipline, Rafting, River Swimming<br>
+                <strong>Into The Forest:</strong> Boating, Kayaking, Zipline, Rafting, River Swimming<br>
+                <strong>9 Coins Resort:</strong> Boating, Kayaking, Zipline, Rafting, River Swimming
+            </div>
+            <div class="error" id="packageTypeError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="totalPeople">Total Number of People: *</label>
+            <input type="number" id="totalPeople" name="totalPeople" required min="1" max="50">
+            <div class="error" id="totalPeopleError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="childrenUnder5">Number of Children (Under 5 years):</label>
+            <input type="number" id="childrenUnder5" name="childrenUnder5" min="0" max="10" value="0">
+            <div class="error" id="childrenUnder5Error"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="checkInDate">Check-in Date: *</label>
+            <input type="date" id="checkInDate" name="checkInDate" required>
+            <div class="error" id="checkInDateError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="checkOutDate">Check-out Date: *</label>
+            <input type="date" id="checkOutDate" name="checkOutDate" required>
+            <div class="error" id="checkOutDateError"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="specialRequests">Special Requests (Optional):</label>
+            <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="Any special requirements or preferences..." maxlength="500"></textarea>
+            <div class="error" id="specialRequestsError"></div>
+        </div>
+        
+        <!-- Optional: Web3Forms fallback (set your access key to enable) -->
+        <input type="hidden" id="web3formsAccessKey" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="from_name" value="Dandeli Booking Form">
+        <input type="hidden" name="subject" value="New Booking Request - Dandeli">
+        
+        <div class="price-display" id="priceDisplay">
+            <span id="priceText"></span>
+        </div>
+        
+        <div class="form-group">
+            <button type="submit" id="submitBtn">Submit Booking</button>
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Processing your booking...</p>
+        </div>
+        
+        <div class="success" id="successMessage"></div>
+    </form>
+</div>
+
+<!-- Optional: EmailJS SDK (only used if configured below) -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('bookingForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const loading = document.getElementById('loading');
+    const successMessage = document.getElementById('successMessage');
+    const priceDisplay = document.getElementById('priceDisplay');
+    const priceText = document.getElementById('priceText');
+    
+    // Package prices
+    const packagePrices = {
+        'aditya-homestay': 2000,
+        'green-valley': 2200,
+        'panther': 2200,
+        'into-the-forest': 2000,
+        '9-coins-resort': 2000
+    };
+    
+    // Set minimum date to today
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('checkInDate').min = today;
+    document.getElementById('checkOutDate').min = today;
+    
+    // Update checkout minimum date when checkin changes
+    document.getElementById('checkInDate').addEventListener('change', function() {
+        const checkInDate = this.value;
+        if (checkInDate) {
+            document.getElementById('checkOutDate').min = checkInDate;
+            // Clear checkout date if it's now invalid
+            const checkOutDate = document.getElementById('checkOutDate').value;
+            if (checkOutDate && checkOutDate <= checkInDate) {
+                document.getElementById('checkOutDate').value = '';
+            }
+        }
+    });
+    
+    // Calculate and display price
+    function updatePrice() {
+        const packageType = document.getElementById('packageType').value;
+        const totalPeople = parseInt(document.getElementById('totalPeople').value) || 0;
+        
+        if (packageType && totalPeople > 0) {
+            const basePrice = packagePrices[packageType];
+            const totalAmount = basePrice * totalPeople;
+            priceText.textContent = `Total Amount: ₹${totalAmount.toLocaleString('en-IN')} (₹${basePrice.toLocaleString('en-IN')} × ${totalPeople} people)`;
+            priceDisplay.style.display = 'block';
+        } else {
+            priceDisplay.style.display = 'none';
+        }
+    }
+    
+    // Add event listeners for price calculation
+    document.getElementById('packageType').addEventListener('change', updatePrice);
+    document.getElementById('totalPeople').addEventListener('input', updatePrice);
+    
+    // Clear all error messages
+    function clearErrors() {
+        const errorElements = document.querySelectorAll('.error');
+        errorElements.forEach(element => {
+            element.textContent = '';
+        });
+    }
+    
+    // Show error message
+    function showError(fieldId, message) {
+        const errorElement = document.getElementById(fieldId + 'Error');
+        if (errorElement) {
+            errorElement.textContent = message;
+        }
+    }
+    
+    // Validate form
+    function validateForm() {
+        clearErrors();
+        let isValid = true;
+        
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const packageType = document.getElementById('packageType').value;
+        const totalPeopleRaw = document.getElementById('totalPeople').value;
+        const totalPeople = parseInt(totalPeopleRaw, 10);
+        const checkInDate = document.getElementById('checkInDate').value;
+        const checkOutDate = document.getElementById('checkOutDate').value;
+        const specialRequests = document.getElementById('specialRequests').value.trim();
+        const childrenUnder5Raw = document.getElementById('childrenUnder5').value;
+        const childrenUnder5 = parseInt(childrenUnder5Raw || '0', 10);
+        
+        if (!name) {
+            showError('name', 'Name is required');
+            isValid = false;
+        } else if (name.length > 50) {
+            showError('name', 'Name cannot be more than 50 characters');
+            isValid = false;
+        }
+        
+        if (!email) {
+            showError('email', 'Email is required');
+            isValid = false;
+        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showError('email', 'Please enter a valid email address');
+            isValid = false;
+        }
+        
+        if (!phone) {
+            showError('phone', 'Phone number is required');
+            isValid = false;
+        } else if (!/^[0-9]{10}$/.test(phone)) {
+            showError('phone', 'Please enter a valid 10-digit phone number');
+            isValid = false;
+        }
+        
+        if (!packageType) {
+            showError('packageType', 'Please select a package type');
+            isValid = false;
+        }
+        
+        if (Number.isNaN(totalPeople) || totalPeople < 1) {
+            showError('totalPeople', 'At least 1 person is required');
+            isValid = false;
+        } else if (totalPeople > 50) {
+            showError('totalPeople', 'Maximum 50 people allowed');
+            isValid = false;
+        }
+
+        if (!Number.isNaN(childrenUnder5) && childrenUnder5 > totalPeople) {
+            showError('childrenUnder5', 'Children under 5 cannot exceed total people');
+            isValid = false;
+        }
+        
+        if (!checkInDate) {
+            showError('checkInDate', 'Check-in date is required');
+            isValid = false;
+        }
+        
+        if (!checkOutDate) {
+            showError('checkOutDate', 'Check-out date is required');
+            isValid = false;
+        }
+        
+        if (checkInDate && checkOutDate && checkInDate >= checkOutDate) {
+            showError('checkOutDate', 'Check-out date must be after check-in date');
+            isValid = false;
+        }
+        
+        if (specialRequests && specialRequests.length > 500) {
+            showError('specialRequests', 'Special requests cannot exceed 500 characters');
+            isValid = false;
+        }
+        
+        return isValid;
+    }
+    
+    // Email delivery configuration (enable one of the fallbacks by providing real values)
+    const EMAILJS_ENABLED = false; // set to true after configuring the IDs below
+    const EMAILJS_SERVICE_ID = 'YOUR_EMAILJS_SERVICE_ID';
+    const EMAILJS_TEMPLATE_ID = 'YOUR_EMAILJS_TEMPLATE_ID';
+    const EMAILJS_PUBLIC_KEY = 'YOUR_EMAILJS_PUBLIC_KEY';
+
+    function isWeb3FormsConfigured() {
+        const key = document.getElementById('web3formsAccessKey')?.value || '';
+        return key && key !== 'YOUR_WEB3FORMS_ACCESS_KEY';
+    }
+
+    async function sendViaWeb3Forms(formData) {
+        const key = document.getElementById('web3formsAccessKey').value;
+        const payload = new FormData();
+        payload.append('access_key', key);
+        payload.append('subject', 'New Booking Request - Dandeli');
+        payload.append('from_name', 'Dandeli Booking Form');
+        // Map our fields into a readable message
+        payload.append('name', formData.name);
+        payload.append('email', formData.email);
+        payload.append('phone', formData.phone);
+        payload.append('packageType', formData.packageType);
+        payload.append('totalPeople', String(formData.totalPeople));
+        payload.append('childrenUnder5', String(formData.childrenUnder5 || 0));
+        payload.append('checkInDate', formData.checkInDate);
+        payload.append('checkOutDate', formData.checkOutDate);
+        if (formData.specialRequests) payload.append('specialRequests', formData.specialRequests);
+
+        const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: payload
+        });
+        let json = {};
+        try { json = await res.json(); } catch (_) {}
+        if (!res.ok || json?.success === false) {
+            throw new Error(json?.message || 'Web3Forms submission failed');
+        }
+        return json;
+    }
+
+    async function sendViaEmailJS(formData) {
+        if (!EMAILJS_ENABLED) throw new Error('EmailJS disabled');
+        if (!window.emailjs) throw new Error('EmailJS SDK not loaded');
+        window.emailjs.init(EMAILJS_PUBLIC_KEY);
+        const templateParams = {
+            name: formData.name,
+            email: formData.email,
+            phone: formData.phone,
+            packageType: formData.packageType,
+            totalPeople: formData.totalPeople,
+            childrenUnder5: formData.childrenUnder5 || 0,
+            checkInDate: formData.checkInDate,
+            checkOutDate: formData.checkOutDate,
+            specialRequests: formData.specialRequests || ''
+        };
+        const res = await window.emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams);
+        return res;
+    }
+
+    // Detect API base URL
+    const API_BASE = (window.API_BASE && typeof window.API_BASE === 'string')
+        ? window.API_BASE.replace(/\/$/, '')
+        : 'http://localhost:3000';
+
+    // Handle form submission
+    form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        if (!validateForm()) {
+            return;
+        }
+        
+        // Show loading state
+        submitBtn.disabled = true;
+        loading.style.display = 'block';
+        successMessage.textContent = '';
+        successMessage.style.color = '#28a745';
+        
+        // Prepare form data
+        const formData = {
+            name: document.getElementById('name').value.trim(),
+            email: document.getElementById('email').value.trim(),
+            phone: document.getElementById('phone').value.trim(),
+            packageType: document.getElementById('packageType').value,
+            totalPeople: parseInt(document.getElementById('totalPeople').value),
+            childrenUnder5: parseInt(document.getElementById('childrenUnder5').value) || 0,
+            checkInDate: document.getElementById('checkInDate').value,
+            checkOutDate: document.getElementById('checkOutDate').value,
+            specialRequests: document.getElementById('specialRequests').value.trim() || undefined
+        };
+        
+        try {
+            console.log('Submitting form data:', formData);
+            
+            // Try the main booking endpoint first
+            let response = await fetch(`${API_BASE}/api/bookings`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(formData)
+            });
+            
+            console.log('Response status:', response.status);
+            let result = null;
+            try {
+                result = await response.json();
+            } catch (parseError) {
+                result = { message: 'Invalid JSON response from server.' };
+            }
+            console.log('Response data:', result);
+            
+            if (response.ok) {
+                // Success
+                const bookingRef = (result && result.data && result.data.bookingReference) ? result.data.bookingReference : 'DA' + Date.now();
+                successMessage.textContent = `✅ Booking submitted successfully! Your booking reference is: ${bookingRef}. We'll send you a confirmation email shortly.`;
+                form.reset();
+                
+                // Reset date constraints and hide price
+                document.getElementById('checkInDate').min = today;
+                document.getElementById('checkOutDate').min = today;
+                priceDisplay.style.display = 'none';
+                
+                // Reset form validation
+                clearErrors();
+            } else {
+                // If main endpoint failed, try simple-booking fallback endpoint
+                let simpleTried = false;
+                if (response.status >= 500 || response.status === 404 || (result && result.message === 'Invalid JSON response from server.')) {
+                    simpleTried = true;
+                    try {
+                        const resp2 = await fetch(`${API_BASE}/api/simple-booking`, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(formData)
+                        });
+                        let json2 = null;
+                        try { json2 = await resp2.json(); } catch(_) { json2 = { message: 'Invalid JSON response from simple endpoint.' }; }
+                        if (resp2.ok) {
+                            const bookingRef2 = (json2 && json2.data && json2.data.bookingReference) ? json2.data.bookingReference : 'DA' + Date.now();
+                            successMessage.textContent = `✅ Booking submitted successfully! Your booking reference is: ${bookingRef2}.`;
+                            form.reset();
+                            document.getElementById('checkInDate').min = today;
+                            document.getElementById('checkOutDate').min = today;
+                            priceDisplay.style.display = 'none';
+                            clearErrors();
+                            return; // stop further handling
+                        } else {
+                            // Merge error info
+                            result = json2;
+                        }
+                    } catch (fallbackErr) {
+                        console.error('simple-booking fallback error:', fallbackErr);
+                    }
+                }
+                // Error from backend
+                if (result && result.errors) {
+                    // Field-specific errors
+                    Object.keys(result.errors).forEach(field => {
+                        showError(field, result.errors[field]);
+                    });
+                } else {
+                    // Attempt email fallbacks if configured
+                    let sent = false;
+                    let sendError = '';
+                    try {
+                        if (isWeb3FormsConfigured()) {
+                            await sendViaWeb3Forms(formData);
+                            sent = true;
+                        }
+                    } catch (err) {
+                        sendError = err && err.message ? err.message : String(err);
+                    }
+                    if (!sent) {
+                        try {
+                            await sendViaEmailJS(formData);
+                            sent = true;
+                        } catch (err2) {
+                            sendError = err2 && err2.message ? err2.message : String(err2);
+                        }
+                    }
+                    if (sent) {
+                        successMessage.textContent = '✅ Booking details emailed successfully! We will contact you shortly.';
+                        form.reset();
+                        document.getElementById('checkInDate').min = today;
+                        document.getElementById('checkOutDate').min = today;
+                        priceDisplay.style.display = 'none';
+                        clearErrors();
+                    } else {
+                        const msg = (result && (result.message || result.error)) || 'Something went wrong.';
+                        successMessage.textContent = `❌ Error: ${msg}${ sendError ? ' (' + sendError + ')' : '' }`;
+                        successMessage.style.color = '#dc3545';
+                    }
+                }
+            }
+        } catch (error) {
+            console.error('Error submitting booking:', error);
+            // Network or CORS error: attempt email fallbacks
+            let sent = false;
+            let sendError = '';
+            try {
+                if (isWeb3FormsConfigured()) {
+                    await sendViaWeb3Forms(formData);
+                    sent = true;
+                }
+            } catch (err) {
+                sendError = err && err.message ? err.message : String(err);
+            }
+            if (!sent) {
+                try {
+                    await sendViaEmailJS(formData);
+                    sent = true;
+                } catch (err2) {
+                    sendError = err2 && err2.message ? err2.message : String(err2);
+                }
+            }
+            if (sent) {
+                successMessage.textContent = '✅ Booking details emailed successfully! We will contact you shortly.';
+                successMessage.style.color = '#28a745';
+                form.reset();
+                document.getElementById('checkInDate').min = today;
+                document.getElementById('checkOutDate').min = today;
+                priceDisplay.style.display = 'none';
+                clearErrors();
+            } else {
+                successMessage.textContent = `❌ Network error. Please try again later${ sendError ? ' (' + sendError + ')' : '' }.`;
+                successMessage.style.color = '#dc3545';
+            }
+        } finally {
+            // Hide loading state
+            submitBtn.disabled = false;
+            loading.style.display = 'none';
+        }
+    });
+});
+</script>
+</body>
+</html>

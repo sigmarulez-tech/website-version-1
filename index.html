@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Dandeli Adventures</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="theme-color" content="#000000">
+
+    <link href="https://fonts.googleapis.com/css?family=Mukta+Mahee:200,300,400|Playfair+Display:400,700" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/lg2.png">
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    
+    <link rel="stylesheet" href="fonts/ionicons/css/ionicons.min.css">
+    <link rel="stylesheet" href="fonts/fontawesome/css/font-awesome.min.css">
+    <script src="https://static.elfsight.com/platform/platform.js" async></script>
+    <!-- Theme Style -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      /* Mobile menu layout fixes */
+      .site-navbar {
+        width: 100vw !important;
+        
+        height: 100vh !important;
+        max-width: 100vw !important;
+        max-height: 100vh !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        box-sizing: border-box !important;
+      }
+      
+      .site-navbar .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 20px 15px !important;
+        margin: 0 !important;
+      }
+      
+      .site-navbar .row {
+        margin: 0 !important;
+        width: 100% !important;
+      }
+      
+      .site-navbar .col-md-6 {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 15px !important;
+        margin-bottom: 30px !important;
+      }
+      
+      .site-navbar .menu {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      
+      .site-navbar .menu li {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      
+      .site-navbar .menu li a {
+        display: block !important;
+        width: 100% !important;
+        padding: 15px 0 !important;
+        font-size: 24px !important;
+        text-align: left !important;
+        border-bottom: 1px solid #eee !important;
+      }
+      
+      .site-navbar .extra-info {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      
+      .site-navbar .extra-info h3 {
+        font-size: 18px !important;
+        margin-bottom: 15px !important;
+      }
+      
+      .site-navbar .extra-info p {
+        font-size: 14px !important;
+        margin-bottom: 10px !important;
+        line-height: 1.4 !important;
+      }
+      
+      /* Prevent horizontal scroll */
+      body {
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+      }
+      
+      html {
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+      }
+      
+      /* Clean up header spacing */
+      .site-header {
+        padding: 20px 0 !important;
+      }
+      
+      .site-header .row {
+        align-items: center !important;
+      }
+      
+      .site-header .col-8 {
+        display: flex !important;
+        justify-content: flex-end !important;
+        align-items: center !important;
+      }
+      
+      /* Remove unnecessary header space from menu */
+      .site-navbar .row.full-height {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+      }
+      
+      .site-navbar nav {
+        padding-top: 0 !important;
+      }
+      
+      .site-navbar .container {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+      }
+      
+      /* Adjust menu items for proper spacing */
+      .site-navbar nav .menu {
+        margin-top: 20px !important;
+      }
+      
+      /* Ensure close button remains accessible */
+      .site-navbar .close-btn {
+        top: 10px !important;
+        right: 10px !important;
+      }
+      
+      /* Ensure proper alignment of menu content */
+      .site-navbar .row .col-md-6 {
+        padding-top: 0 !important;
+      }
+      
+      /* Maintain proper spacing for contact info section */
+      .site-navbar .extra-info {
+        margin-top: 20px !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="elfsight-app-c9af9f29-ffed-42db-85a2-49f453f2c85b" data-elfsight-app-lazy></div>
+    <!-- Main content starts here -->
+    
+    <div class="site-wrap">
+    <header class="site-header">
+      
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-4 site-logo" data-aos="fade"><a href="index.html"><img src="img/lg2.png" style="height: 150px;"></a></div>
+          <div class="col-8">
+            <div class="d-flex align-items-center justify-content-end">
+              <div class="site-menu-toggle js-site-menu-toggle" style="position: relative; z-index: 10000; cursor: pointer;">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <!-- END menu-toggle -->
+            </div>
+
+            <!-- Main center menu (original) -->
+            <div class="site-navbar js-site-navbar" style="display: none;">
+              <button class="close-btn js-close-menu">&times;</button>
+              <nav role="navigation">
+                <div class="container">
+                  <div class="row full-height align-items-center">
+                    <div class="col-md-6">
+                      <ul class="list-unstyled menu">
+                        <li class="active"><a href="index.html">Home</a></li>
+                        <li><a href="hotel.html">Resorts</a></li>
+                        <li><a href="resort.html">Resort</a></li>
+                        <li><a href="homestay-accommodation.html">Home Stay</a></li>
+                        <li><a href="about.html">Water Activities</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6 extra-info">
+                      <div class="row">
+                        <div class="col-md-6 mb-5">
+                          <h3>Contact Info</h3>
+                          <p>Chennama Circle , Kulgi Road <br>Dandeli 581325</p>
+                          <p>dandeliadventuresoriginal@gmail.com</p>
+                          <p>(+91) 8904704234 <br>(+91) 8277385225</p>
+                          
+                        </div>
+                        <div class="col-md-6">
+                          <h3>Connect With Us</h3>
+                          <ul class="list-unstyled">
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">Instagram</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            
+            <!-- Main navigation ends here -->
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- END head -->
+
+    <section class="site-hero overlay page-inside">
+
+      <div class="parallax-bg" style="background-image: url(img/bg.jpg)"></div>
+      <div class="container">
+        <video autoplay loop muted playsinline class="back-video">
+          <source src="img/v1.mp4" type="video/mp4">
+        </video>
+        <div class="row site-hero-inner justify-content-center align-items-center">
+          <div class="col-md-10 text-center">
+            <br>
+            <br>
+            <br>
+            <h1 class="heading" data-aos="fade-up">Welcome to <em>Dandeli</em> Adventures</h1>
+            <p class="sub-heading mb-5" data-aos="fade-up" data-aos-delay="100">Discover our world-class hotel & restaurant resort.</p>
+            <p data-aos="fade-up" data-aos-delay="100"><a href="form.html" class="btn uppercase btn-primary mr-md-2 mr-0 mb-3 d-sm-inline d-block">BOOK NOW at 1499/-</a> </p>
+            <p style="font-size: 30px; color: white;margin:auto;;">Enjoy all inclusive packages Starting from just <b>₹1400.</b><br>& SAVE UP TO <b>50%!</b></p>
+            <div class="footer">
+              <a href="tel:+918904704234">
+                  <img class="phone" style="height: 65px;border-radius: 50%;float:left; margin-right: 100px;position: fixed;" src="img/phone1.png" alt="Phone Icon">
+              </a>
+          </div>
+          </div>
+          
+        </div>
+        
+        <!-- <a href="#" class="scroll-down">Scroll Down</a> -->
+      </div>
+    </section>
+    <!-- END section -->
+
+    <section class="section visit-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <h1 class="heading" data-aos="fade-right" style="font-size: 28px;">you can visit</h1>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 col-md-6 visit mb-3" data-aos="fade-right">
+            <a href="resort.html"><img src="img/hom.jpg" style="height: 300px;" alt="Image placeholder" class="img-fluid"> </a>
+            <h3><a href="resort.html">Resorts</a></h3>
+            <div class="reviews-star float-left">
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star-half"></span>
+              <span class="ion-android-star-outline"></span>
+            </div>
+            <span class="reviews-count float-right" style="color: black;">
+            <b>Starting at 1299/-</b>
+            </span>
+          </div>
+          <div class="col-lg-3 col-md-6 visit mb-3" data-aos="fade-right" data-aos-delay="100">
+            <a href="about.html"><img src="img/raf.jpg" style="height: 300px;" alt="Image placeholder" class="img-fluid"> </a>
+            <h3><a href="about.html">Water Activities</a></h3>
+            <div class="reviews-star float-left">
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star-half"></span>
+              <span class="ion-android-star-outline"></span>
+            </div>
+            <span class="reviews-count float-right" style="color: black;">
+              <b>Starting at 1299/-</b>
+            </span>
+          </div>
+          <div class="col-lg-3 col-md-6 visit mb-3 aos-init aos-animate" data-aos="fade-right" data-aos-delay="200">
+            <a href="homestay.html"><img src="img/res.jpg" style="height: 300px;" alt="Image placeholder" class="img-fluid"> </a>
+            <h3><a href="homestay.html">Home Stay</a></h3>
+            <div class="reviews-star float-left">
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star-outline"></span>
+            </div>
+            <span class="reviews-count float-right" style="color: black;">
+              <b>Starting at 1299/-</b>
+            </span>
+          </div>
+          <div class="col-lg-3 col-md-6 visit mb-3" data-aos="fade-right" data-aos-delay="300">
+            <a href="hotel.html"><img src="img/a11.jpg" style="height: 300px;" alt="Image placeholder" class="img-fluid"> </a>
+            <h3><a href="hotel.html">Hotel Rooms</a></h3>
+            <div class="reviews-star float-left">
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star"></span>
+              <span class="ion-android-star-outline"></span>
+            </div>
+            <span class="reviews-count float-right" style="color: black;">
+              <b>Starting at 1299/-</b>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END section -->
+    <!--water Activities Section-->
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-md-8">
+          <h2 class="heading" data-aos="fade-up" style="font-size: 80px;">Activities we provide</h2>
+          <p class="lead" data-aos="fade-up">Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo odio repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores quis, blanditiis laboriosam alias. Sed.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="media media-custom d-block mb-4">
+            <a href="#" class="mb-4 d-block"><img src="img/w2.png" alt="Image placeholder" class="img-fluid" style="height: 300px;"></a>
+            <div class="media-body">
+              <span class="meta-post"></span>
+              <h2 class="mt-0 mb-3"><a href="#">Boating Just at 1499/-</a></h2>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="200">
+          <div class="media media-custom d-block mb-4">
+            <a href="#" class="mb-4 d-block"><img src="img/w1.jpg" alt="Image placeholder" class="img-fluid" style="height: 300px;"></a>
+            <div class="media-body">
+              <span class="meta-post"></span>
+              <h2 class="mt-0 mb-3"><a href="#">Water Zorbing Just at 1499/-</a></h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="300">
+          <div class="media media-custom d-block mb-4">
+            <a href="#" class="mb-4 d-block"><img src="img/w3.jpeg" alt="Image placeholder" class="img-fluid" style="height: 300px;"></a>
+            <div class="media-body">
+              <span class="meta-post"></span>
+              <h2 class="mt-0 mb-3"><a href="#">Rafting Just at 1499/-</a></h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="media media-custom d-block mb-4">
+            <a href="#" class="mb-4 d-block"><img src="img/w5.jpg" alt="Image placeholder" class="img-fluid" style="height: 300px;"></a>
+            <div class="media-body">
+              <span class="meta-post"></span>
+              <h2 class="mt-0 mb-3"><a href="#">Jungle Safari Just at 1499/-</a></h2>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="200">
+          <div class="media media-custom d-block mb-4">
+            <a href="#" class="mb-4 d-block"><img src="img/w6.png" alt="Image placeholder" class="img-fluid" style="height: 300px;"></a>
+            <div class="media-body">
+              <span class="meta-post"></span>
+              <h2 class="mt-0 mb-3"><a href="#">Bird Watch Just at 1499/-</a></h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="300">
+          <div class="media media-custom d-block mb-4">
+            <a href="#" class="mb-4 d-block"><img src="img/w7.jpg" alt="Image placeholder" class="img-fluid" style="height: 300px;"></a>
+            <div class="media-body">
+              <span class="meta-post"></span>
+              <h2 class="mt-0 mb-3"><a href="#">Elephant Just at 1499/-</a></h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+<!--End Section-->
+
+
+    
+    <section class="section slider-section">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-4">
+          <div class="col-md-8">
+            <h4 class="heading" data-aos="fade-up" style="font-size: 40px;">A gorgeous place to enjoy your life.</h4>
+            <p class="lead" data-aos="fade-up" data-aos-delay="100"></p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12">
+            <div class="home-slider major-caousel owl-carousel" data-aos="fade-up" data-aos-delay="0">
+              <div class="slider-item">
+                <img src="img/a1.jpg" alt="Image placeholder" class="img-fluid">
+              </div>
+              <div class="slider-item">
+                <img src="img/a2.jpg" alt="Image placeholder" class="img-fluid">
+              </div>
+              <div class="slider-item">
+                <img src="img/a3.jpg" alt="Image placeholder" class="img-fluid">
+              </div>
+              <div class="slider-item">
+                <img src="img/a4.jpg" alt="Image placeholder" class="img-fluid">
+              </div>
+              <div class="slider-item">
+                <img src="img/a5.jpg" alt="Image placeholder" class="img-fluid">
+              </div>
+              <div class="slider-item">
+                <img src="img/a6.jpg" alt="Image placeholder" class="img-fluid">
+              </div>
+            </div>
+            <!-- END slider -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END section -->
+    
+    <section class="section blog-post-entry bg-pattern">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-md-8">
+            <h2 class="heading" data-aos="fade-up">Recent Blog Post</h2>
+            <p class="lead" data-aos="fade-up">Begin Your New Life Experience With Our New Dandeli Packages</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="media media-custom d-block mb-4">
+              <a href="#" class="mb-4 d-block"><img src="img/a8.jpg" alt="Image placeholder" class="img-fluid" style="height: 250px;"></a>
+              <div class="media-body">
+                <span class="meta-post">February 26, 2019</span>
+                <h2 class="mt-0 mb-3"><a href="#">Five Reasons to Stay at Dandeli's Best Resort</a></h2>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="200">
+            <div class="media media-custom d-block mb-4">
+              <a href="#" class="mb-4 d-block"><img src="img/a5.jpg" alt="Image placeholder" class="img-fluid" style="height: 250px;"></a>
+              <div class="media-body">
+                <span class="meta-post">March 26, 2019</span>
+                <h2 class="mt-0 mb-3"><a href="#">Five Reasons to Stay at in Dandeli</a></h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6 col-12 post" data-aos="fade-up" data-aos-delay="300">
+            <div class="media media-custom d-block mb-4">
+              <a href="#" class="mb-4 d-block"><img src="img/a2.jpg" alt="Image placeholder" class="img-fluid" style="height: 250px;"></a>
+              <div class="media-body">
+                <span class="meta-post">April 26, 2020</span>
+                <h2 class="mt-0 mb-3"><a href="#">Five Reasons to Stay at our Resort</a></h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END section -->
+    <section class="section testimonial-section">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-md-8">
+            <h2 class="heading" data-aos="fade-up">Testimonial</h2>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial text-center">
+              <div class="author-image mb-3">
+                <img src="img/person_1.jpg" alt="Image placeholder" class="rounded-circle">
+              </div>
+              <blockquote>
+
+                <p>&ldquo;Et quidem, impedit eum fugiat excepturi iste aliquid suscipit, tempore, delectus rem soluta voluptatem distinctio sed dolores, magni fugit nemo cum expedita. Totam a accusantium sunt aut autem placeat officia.&rdquo;</p>
+              </blockquote>
+              <p><em>&mdash; Jean Smith</em></p>
+              
+            </div>
+          </div>
+          <!-- END col -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial text-center">
+              <div class="author-image mb-3">
+                <img src="img/person_2.jpg" alt="Image placeholder" class="rounded-circle">
+              </div>
+              <blockquote>
+                <p>&ldquo;Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo odio repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores quis, blanditiis laboriosam alias&rdquo;</p>
+              </blockquote>
+              <p><em>&mdash; John Doe</em></p>
+            </div>
+          </div>
+          <!-- END col -->
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial text-center">
+              <div class="author-image mb-3">
+                <img src="img/person_3.jpg" alt="Image placeholder" class="rounded-circle">
+              </div>
+              <blockquote>
+
+                <p>&ldquo;Nostrum, alias, provident magnam sit blanditiis laboriosam unde quaerat, at ipsam, ratione maiores saepe nisi modi corporis quas! Beatae quam, quod aspernatur debitis nesciunt quasi porro ea iste nobis aliquid perspiciatis nostrum culpa impedit aut, iure blanditiis itaque similique sunt!&rdquo;</p>
+              </blockquote>
+              <p><em>&mdash; John Doe</em></p>
+            </div>
+          </div>
+          <!-- END col -->
+        </div>
+      </div>
+    </section>
+    <footer class="section footer-section">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-md-3 mb-5">
+            <ul class="list-unstyled link">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Help</a></li>
+             <li><a href="#">Rooms</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-5">
+            <ul class="list-unstyled link">
+              <li><a href="#">Our Location</a></li>
+              <li><a href="#">The Hosts</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Restaurant</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-5 pr-md-5 contact-info">
+            <p><span class="d-block">Address:</span> <span> Chennama Circle , Kulgi Road Dandeli 581325</span></p>
+            <p><span class="d-block">Phone:</span> <span> (+91) 8904704234 <br>(+91) 8277385225</span></p>
+            <p><span class="d-block">Email:</span> <span> dandeliadventuresoriginal@gmail.com</span></p>
+          </div>
+          <div class="col-md-3 mb-5">
+            <p>Sign up for our newsletter</p>
+            <form id="newsletterForm" class="footer-newsletter">
+              <div class="form-group">
+                <input type="email" id="newsletterEmail" name="email" class="form-control" placeholder="Your email..." required>
+                <button type="submit" id="newsletterBtn" class="btn"><span class="fa fa-paper-plane"></span></button>
+              </div>
+              <div id="newsletterMessage" class="mt-2" style="display: none;"></div>
+            </form>
+          </div>
+        </div>
+        <div class="row bordertop pt-5">
+          <p class="col-md-6 text-left"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">DEvelopers</a>
+<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+            
+          <p class="col-md-6 text-right social">
+            <a href="#"><span class="fa fa-tripadvisor"></span></a>
+            <a href="#"><span class="fa fa-facebook"></span></a>
+            <a href="#"><span class="fa fa-twitter"></span></a>
+          </p>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/redirect.js"></script>
+    
+    <!-- Offer Modal -->
+    <div class="modal fade" id="offerModal" tabindex="-1" role="dialog" aria-labelledby="offerModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content" style="background-color:#0f0f0f; color:#fff; border-radius:10px; overflow:hidden;">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close" id="offerCloseX" style="position:absolute; right:12px; top:8px; z-index:2; color:#fff; opacity:1;">
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <img src="img/a1.jpg" alt="Offer" class="img-fluid" style="width:100%; height:220px; object-fit:cover;">
+          <div class="modal-body text-center" style="padding:20px 18px 10px 18px;">
+            <h5 id="offerModalLabel" style="margin-bottom:8px;">Special Offer! 🎉</h5>
+            <h4 style="color:#20c997; font-weight:700;">Day Package at Just ₹799!</h4>
+            <p style="color:#c7c7c7; margin-top:6px;">Experience the best of Dandeli at an unbeatable price</p>
+            <button id="offerWhatsAppBtn" class="btn btn-success btn-block" style="margin-top:8px;">Book Now on WhatsApp</button>
+            <button id="offerLaterBtn" class="btn btn-outline-secondary btn-block" style="margin-top:10px; color:#ddd; border-color:#444;">Maybe Later</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Offer Modal -->
+    
+    <!-- Offer Widget (appears after "Maybe Later") -->
+    <style>
+      /* Subtle flicker/pulse to gain attention */
+      @keyframes flickerPulse {
+        0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(32, 201, 151, 0.5); }
+        50% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(32, 201, 151, 0); }
+      }
+      .offer-widget {
+        position: fixed; z-index: 1040; /* above typical UI, below modal backdrop */
+      }
+      .offer-widget .offer-btn {
+        display: flex; align-items: center; gap: 8px;
+        background: #20c997; color: #0e0e0e; border-radius: 999px;
+        padding: 10px 14px; cursor: pointer; font-weight: 700;
+        animation: flickerPulse 2.2s ease-in-out infinite;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+      }
+      .offer-widget .offer-btn img { width: 22px; height: 22px; border-radius: 4px; object-fit: cover; }
+      .offer-widget .mini { font-size: 13px; line-height: 1.1; }
+      .offer-popup {
+        position: fixed; width: 320px; max-width: calc(100vw - 40px);
+        background: #0f0f0f; color: #fff; border-radius: 10px;
+        box-shadow: 0 16px 30px rgba(0,0,0,0.4); overflow: hidden; display: none;
+        z-index: 1041;
+      }
+      .offer-popup .head { display:flex; align-items:center; justify-content:space-between; padding:10px 12px; background:#121212; }
+      .offer-popup .head strong { color:#20c997; }
+      .offer-popup .body { padding: 12px; }
+      .offer-popup .actions .btn { width: 100%; margin-top: 8px; }
+      .corner-bottom-right { right: 20px; bottom: 20px; }
+      .corner-top-right { right: 20px; top: 20px; }
+      .corner-top-left { left: 20px; top: 20px; }
+      /* Intentionally avoid bottom-left to not clash with phone button */
+    </style>
+    
+    <div id="offerWidget" class="offer-widget corner-bottom-right" style="display:none;">
+      <div class="offer-btn" id="offerWidgetBtn" aria-label="Special Offer">
+        <img src="img/a1.jpg" alt="Offer">
+        <div class="mini">🎉 Day Package <strong>₹799</strong> • Tap to view</div>
+      </div>
+    </div>
+    
+    <div id="offerWidgetPopup" class="offer-popup corner-bottom-right" role="dialog" aria-live="polite" aria-label="Special Offer">
+      <div class="head">
+        <strong>Special Offer! 🎉</strong>
+        <button id="offerPopupClose" class="close" aria-label="Close" style="color:#fff; opacity:1;">&times;</button>
+      </div>
+      <img src="img/a1.jpg" alt="Offer" style="width:100%; height:150px; object-fit:cover;">
+      <div class="body">
+        <h5 style="margin:0 0 6px 0;">Day Package at Just ₹799!</h5>
+        <p style="margin:0 0 8px 0; color:#c7c7c7;">Experience the best of Dandeli at an unbeatable price</p>
+        <div class="actions">
+          <button id="offerPopupWA" class="btn btn-success">Book Now on WhatsApp</button>
+          <button id="offerPopupLater" class="btn btn-outline-secondary" style="color:#ddd; border-color:#444;">Maybe Later</button>
+        </div>
+      </div>
+    </div>
+    <!-- End Offer Widget -->
+    
+    <script>
+    // Offer modal logic
+    (function() {
+      function suppressForSession() {
+        try { sessionStorage.setItem('offerDismissed', '1'); } catch (e) {}
+      }
+
+      function showOfferIfNeeded() {
+        var dismissed = null;
+        try { dismissed = sessionStorage.getItem('offerDismissed'); } catch (e) {}
+        if (!dismissed) {
+          // Delay slightly to ensure layout is ready
+          setTimeout(function(){
+            $('#offerModal').modal({ backdrop: 'static', keyboard: true, show: true });
+          }, 400);
+        }
+      }
+
+      // Wire up buttons once DOM ready
+      $(function() {
+        // Show modal on first visit (per session)
+        showOfferIfNeeded();
+
+        // Close actions
+        $('#offerLaterBtn, #offerCloseX').on('click', function() {
+          suppressForSession();
+          $('#offerModal').modal('hide');
+          window.OfferWidget && window.OfferWidget.show();
+        });
+
+        // WhatsApp redirect
+        $('#offerWhatsAppBtn').on('click', function() {
+          suppressForSession();
+          var message = encodeURIComponent('Hi! I want to book the Day Package.');
+          // Using primary contact from header/footer
+          var waNumber = '918277385225';
+          var waUrl = 'https://wa.me/' + waNumber + '?text=' + message;
+          window.open(waUrl, '_blank');
+          $('#offerModal').modal('hide');
+        });
+      });
+    })();
+    </script>
+
+    <script>
+    // Floating Offer Widget controller
+    (function(){
+      var widget = document.getElementById('offerWidget');
+      var widgetBtn = document.getElementById('offerWidgetBtn');
+      var popup = document.getElementById('offerWidgetPopup');
+      var popupClose = document.getElementById('offerPopupClose');
+      var popupWA = document.getElementById('offerPopupWA');
+      var popupLater = document.getElementById('offerPopupLater');
+      var corners = ['corner-bottom-right','corner-top-right','corner-top-left'];
+      var cornerIndex = 0;
+
+      function setCorner(el, index){
+        el.classList.remove('corner-bottom-right','corner-top-right','corner-top-left');
+        el.classList.add(corners[index % corners.length]);
+      }
+
+      function moveToNextCorner(){
+        cornerIndex = (cornerIndex + 1) % corners.length;
+        setCorner(widget, cornerIndex);
+        setCorner(popup, cornerIndex);
+      }
+
+      function showWidget(){
+        setCorner(widget, cornerIndex);
+        widget.style.display = 'block';
+      }
+
+      function hidePopup(){
+        popup.style.display = 'none';
+        // Reappear widget at another corner shortly after close
+        moveToNextCorner();
+        showWidget();
+      }
+
+      // Public API to trigger from modal
+      window.OfferWidget = { show: function(){ showWidget(); } };
+
+      // Open mini popup
+      widgetBtn && widgetBtn.addEventListener('click', function(){
+        setCorner(popup, cornerIndex);
+        popup.style.display = 'block';
+        widget.style.display = 'none';
+      });
+
+      // Popup actions
+      popupClose && popupClose.addEventListener('click', function(){ hidePopup(); });
+      popupLater && popupLater.addEventListener('click', function(){ hidePopup(); });
+      popupWA && popupWA.addEventListener('click', function(){
+        var message = encodeURIComponent('Hi! I want to book the Day Package.');
+        var waNumber = '918277385225';
+        var waUrl = 'https://wa.me/' + waNumber + '?text=' + message;
+        window.open(waUrl, '_blank');
+        // Keep widget hidden after engaging WA, but re-show later at next corner
+        setTimeout(function(){ hidePopup(); }, 3000);
+      });
+    })();
+    </script>
+    
+    <script>
+    // Newsletter subscription
+    document.getElementById('newsletterForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const submitBtn = document.getElementById('newsletterBtn');
+        const messageDiv = document.getElementById('newsletterMessage');
+        const email = document.getElementById('newsletterEmail').value;
+        
+        // Disable button and show loading
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="fa fa-spinner fa-spin"></span>';
+        
+        try {
+            const response = await fetch('/api/newsletter', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email: email })
+            });
+            
+            const result = await response.json();
+            
+            if (response.ok) {
+                messageDiv.textContent = '✅ Successfully subscribed! Check your email for confirmation.';
+                messageDiv.className = 'mt-2 text-success';
+                this.reset();
+            } else {
+                messageDiv.textContent = `❌ ${result.error || 'Subscription failed. Please try again.'}`;
+                messageDiv.className = 'mt-2 text-danger';
+            }
+            
+        } catch (error) {
+            console.error('Newsletter subscription error:', error);
+            messageDiv.textContent = '❌ Network error. Please try again.';
+            messageDiv.className = 'mt-2 text-danger';
+        } finally {
+            // Reset button
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<span class="fa fa-paper-plane"></span>';
+            messageDiv.style.display = 'block';
+        }
+    });
+    </script>
+    
+    <script>
+      // Mobile menu toggle functionality - COMPLETELY REWRITTEN
+      document.addEventListener('DOMContentLoaded', function() {
+        console.log('DOM loaded, initializing menu...');
+        
+        var menuToggle = document.querySelector('.js-site-menu-toggle');
+        var navbar = document.querySelector('.js-site-navbar');
+        var closeBtn = document.querySelector('.js-close-menu');
+        var body = document.body;
+        var isMenuOpen = false;
+        
+        console.log('Menu toggle element:', menuToggle);
+        console.log('Navbar element:', navbar);
+        
+        // Force navbar to be hidden initially
+        if (navbar) {
+          navbar.style.display = 'none';
+          navbar.style.visibility = 'hidden';
+          navbar.style.opacity = '0';
+        }
+        
+        // Function to open menu
+        function openMenu() {
+          console.log('Opening menu...');
+          if (navbar) {
+            navbar.style.display = 'block';
+            navbar.style.visibility = 'visible';
+            navbar.style.opacity = '1';
+            navbar.style.position = 'fixed';
+            navbar.style.top = '0';
+            navbar.style.left = '0';
+            navbar.style.right = '0';
+            navbar.style.bottom = '0';
+            navbar.style.width = '100vw';
+            navbar.style.height = '100vh';
+            navbar.style.maxWidth = '100vw';
+            navbar.style.maxHeight = '100vh';
+            navbar.style.background = '#ffffff';
+            navbar.style.zIndex = '99999';
+            navbar.style.overflowX = 'hidden';
+            navbar.style.overflowY = 'auto';
+            navbar.style.transition = 'opacity 0.3s ease';
+            navbar.style.boxSizing = 'border-box';
+            navbar.style.padding = '0';
+            navbar.style.margin = '0';
+          }
+          if (menuToggle) {
+            menuToggle.classList.add('open');
+            menuToggle.style.display = 'none';
+          }
+          if (closeBtn) {
+            closeBtn.style.display = 'flex';
+          }
+          body.style.overflow = 'hidden';
+          body.style.maxWidth = '100vw';
+          isMenuOpen = true;
+        }
+        
+        // Function to close menu
+        function closeMenu() {
+          console.log('Closing menu...');
+          if (navbar) {
+            navbar.style.opacity = '0';
+            setTimeout(function() {
+              navbar.style.display = 'none';
+              navbar.style.visibility = 'hidden';
+            }, 300);
+          }
+          if (menuToggle) {
+            menuToggle.classList.remove('open');
+            menuToggle.style.display = 'flex';
+          }
+          if (closeBtn) {
+            closeBtn.style.display = 'none';
+          }
+          body.style.overflow = '';
+          isMenuOpen = false;
+        }
+        
+        // Add click event listener with multiple fallbacks
+        if (menuToggle) {
+          // Remove any existing event listeners
+          var newToggle = menuToggle.cloneNode(true);
+          menuToggle.parentNode.replaceChild(newToggle, menuToggle);
+          menuToggle = newToggle;
+          
+          // Add event listener
+          menuToggle.addEventListener('click', function(e) {
+            console.log('Menu clicked!');
+            e.preventDefault();
+            e.stopPropagation();
+            
+            if (isMenuOpen) {
+              closeMenu();
+            } else {
+              openMenu();
+            }
+          });
+          
+          // Also add touch event for mobile
+          menuToggle.addEventListener('touchend', function(e) {
+            console.log('Menu touched!');
+            e.preventDefault();
+            e.stopPropagation();
+            
+            if (isMenuOpen) {
+              closeMenu();
+            } else {
+              openMenu();
+            }
+          });
+        }
+        
+        // Add close button event listener
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function(e) {
+            console.log('Close button clicked!');
+            e.preventDefault();
+            e.stopPropagation();
+            closeMenu();
+          });
+        }
+        
+        // Close menu when clicking on links
+        if (navbar) {
+          var menuLinks = navbar.querySelectorAll('.menu a');
+          menuLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+              console.log('Menu link clicked, closing menu');
+              closeMenu();
+            });
+          });
+        }
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(e) {
+          if (isMenuOpen && !navbar.contains(e.target) && !menuToggle.contains(e.target) && !closeBtn.contains(e.target)) {
+            console.log('Clicked outside, closing menu');
+            closeMenu();
+          }
+        });
+        
+        // Close menu on escape key
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && isMenuOpen) {
+            console.log('Escape pressed, closing menu');
+            closeMenu();
+          }
+        });
+        
+        console.log('Menu initialization complete');
+      });
+    </script>
+    </div><!-- End .site-wrap -->
+  </body>
+</html>

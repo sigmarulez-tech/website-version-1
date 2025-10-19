@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Homestays</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="theme-color" content="#000000">
+
+    <link href="https://fonts.googleapis.com/css?family=Mukta+Mahee:200,300,400|Playfair+Display:400,700" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/lg2.png">
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="fonts/ionicons/css/ionicons.min.css">
+    <link rel="stylesheet" href="fonts/fontawesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-4 site-logo" data-aos="fade"><a href="index.html"><img src="img/lg2.png" style="height: 150px;"></a></div>
+          <div class="col-8">
+            <div class="site-menu-toggle js-site-menu-toggle">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="site-navbar js-site-navbar">
+              <button class="close-btn js-close-menu">&times;</button>
+              <nav role="navigation">
+                <div class="container">
+                  <div class="row full-height align-items-center">
+                    <div class="col-md-6">
+                      <ul class="list-unstyled menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotel.html">Resorts</a></li>
+                        <li class="active"><a href="homestay.html">Home Stay</a></li>
+                        <li><a href="about.html">Water Activities</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6 extra-info">
+                      <div class="row">
+                        <div class="col-md-6 mb-5">
+                          <h3>Contact Info</h3>
+                          <p>Chennama Circle , Kulgi Road <br>Dandeli 581325</p>
+                          <p>dandeliadventuresoriginal@gmail.com</p>
+                          <p>(+91) 8904704234 <br>(+91) 8277385225</p>
+                        </div>
+                        <div class="col-md-6">
+                          <h3>Connect With Us</h3>
+                          <ul class="list-unstyled">
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">Instagram</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="site-hero overlay page-inside parallax-section">
+      <div class="parallax-bg" style="background-image: url(img/a7.jpg)"></div>
+      <div class="container">
+        <div class="row site-hero-inner justify-content-center align-items-center">
+          <div class="col-md-10 text-center">
+            <h1 class="heading" data-aos="fade-up">Homestays</h1>
+            <p class="sub-heading mb-5" data-aos="fade-up" data-aos-delay="100">Find your perfect stay in Dandeli</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Feature sections for homestays -->
+    <section class="bg-light">
+      <style>
+        /* Enhanced responsive design with proper image scaling */
+        .half .text { padding: 60px 5%; }
+        .half .text h2 { font-size: 48px; margin-bottom: 20px; letter-spacing: .02em; }
+        .half .text p { font-size: 16px; margin-bottom: 15px; }
+        .half .image { 
+          position: relative; 
+          transition: all .4s cubic-bezier(0.4, 0, 0.2, 1); 
+          min-height: 400px; 
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          background-attachment: scroll;
+          overflow: hidden;
+          display: block;
+          width: 100%;
+        }
+        .half .image:after { 
+          content: ""; 
+          position: absolute; 
+          inset: 0; 
+          background: linear-gradient(135deg, rgba(0,0,0,0.1), rgba(0,0,0,0.4)); 
+          transition: opacity .3s ease;
+        }
+        .half .image:hover { 
+          transform: scale(1.05) translateY(-8px); 
+          box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .half .image:hover:after { 
+          opacity: 0.7; 
+        }
+        .btn.glow { 
+          box-shadow: 0 8px 25px rgba(32,201,151,0.3); 
+          transition: all .3s cubic-bezier(0.4, 0, 0.2, 1); 
+          position: relative;
+          overflow: hidden;
+        }
+        .btn.glow:before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: -100%;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+          transition: left .5s;
+        }
+        .btn.glow:hover { 
+          box-shadow: 0 15px 35px rgba(32,201,151,0.5); 
+          transform: translateY(-3px) scale(1.05); 
+        }
+        .btn.glow:hover:before {
+          left: 100%;
+        }
+        
+        /* Desktop and Large Screens */
+        @media (min-width: 1400px) {
+          .half .text { padding: 80px 6%; }
+          .half .text h2 { font-size: 56px; }
+          .half .image { min-height: 500px; }
+        }
+        
+        /* Laptop and Desktop */
+        @media (max-width: 1399px) and (min-width: 1200px) {
+          .half .text { padding: 60px 5%; }
+          .half .text h2 { font-size: 48px; }
+          .half .image { min-height: 400px; }
+        }
+        
+        /* Small Laptop */
+        @media (max-width: 1199px) and (min-width: 992px) {
+          .half .text { padding: 50px 4%; }
+          .half .text h2 { font-size: 42px; }
+          .half .image { min-height: 350px; }
+        }
+        
+        /* Tablet Portrait */
+        @media (max-width: 991px) and (min-width: 768px) {
+          .half .text { padding: 40px 3%; }
+          .half .text h2 { font-size: 36px; }
+          .half .text p { font-size: 15px; }
+          .half .image { min-height: 300px; }
+        }
+        
+        /* Mobile Landscape and Small Tablet */
+        @media (max-width: 767px) and (min-width: 576px) {
+          .half .text { padding: 30px 2%; }
+          .half .text h2 { font-size: 28px; }
+          .half .text p { font-size: 14px; }
+          .half .image { min-height: 250px; }
+        }
+        
+        /* Mobile Portrait */
+        @media (max-width: 575px) and (min-width: 480px) {
+          .half .text { padding: 25px 2%; }
+          .half .text h2 { font-size: 24px; }
+          .half .text p { font-size: 13px; }
+          .half .image { min-height: 200px; }
+        }
+        
+        /* Small Mobile */
+        @media (max-width: 479px) {
+          .half .text { padding: 20px 1.5%; }
+          .half .text h2 { font-size: 20px; }
+          .half .text p { font-size: 12px; }
+          .half .image { min-height: 180px; }
+        }
+        
+        /* iOS Safari specific fixes */
+        @supports (-webkit-touch-callout: none) {
+          .half .image {
+            -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+          }
+        }
+        
+        /* High DPI displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+          .half .image {
+            background-size: cover;
+            image-rendering: -webkit-optimize-contrast;
+          }
+        }
+        
+        /* Mobile-specific optimizations */
+        @media (max-width: 768px) {
+          .half.d-md-flex {
+            flex-direction: column !important;
+          }
+          .half .image {
+            order: 1;
+            width: 100% !important;
+            min-height: 250px !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            background-attachment: scroll !important;
+            display: block !important;
+            position: relative !important;
+          }
+          .half .text {
+            order: 2;
+            width: 100% !important;
+            padding: 25px 15px !important;
+          }
+          .half .image.order-2 {
+            order: 1 !important;
+          }
+          .half .text[data-aos="fade-left"] {
+            order: 2 !important;
+          }
+          
+          /* Ensure proper touch targets */
+          .btn.glow {
+            min-height: 44px;
+            padding: 12px 24px;
+            font-size: 16px;
+          }
+          
+          /* Mobile viewport fixes */
+          .site-hero-inner {
+            padding: 0 15px;
+          }
+          
+          .container {
+            padding-left: 15px;
+            padding-right: 15px;
+          }
+          
+          /* Force image visibility on mobile */
+          .half .image:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: #f0f0f0;
+            z-index: -1;
+          }
+        }
+        
+        /* Landscape mobile optimization */
+        @media (max-width: 768px) and (orientation: landscape) {
+          .half .image {
+            min-height: 200px !important;
+          }
+          .half .text {
+            padding: 20px 15px !important;
+          }
+          .half .text h2 {
+            font-size: 24px !important;
+          }
+        }
+        
+        /* Ensure consistent appearance across devices */
+        .half {
+          display: flex;
+          align-items: stretch;
+        }
+        
+        @media (max-width: 991px) {
+          .half {
+            flex-direction: column;
+          }
+        }
+        
+        /* Mobile menu layout fixes */
+        .site-navbar {
+          width: 100vw !important;
+          height: 100vh !important;
+          max-width: 100vw !important;
+          max-height: 100vh !important;
+          overflow-x: hidden !important;
+          overflow-y: auto !important;
+          box-sizing: border-box !important;
+        }
+        
+        .site-navbar .container {
+          width: 100% !important;
+          max-width: 100% !important;
+          padding: 20px 15px !important;
+          margin: 0 !important;
+        }
+        
+        .site-navbar .row {
+          margin: 0 !important;
+          width: 100% !important;
+        }
+        
+        .site-navbar .col-md-6 {
+          width: 100% !important;
+          max-width: 100% !important;
+          padding: 0 15px !important;
+          margin-bottom: 30px !important;
+        }
+        
+        .site-navbar .menu {
+          width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        
+        .site-navbar .menu li {
+          width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        
+        .site-navbar .menu li a {
+          display: block !important;
+          width: 100% !important;
+          padding: 15px 0 !important;
+          font-size: 24px !important;
+          text-align: left !important;
+          border-bottom: 1px solid #eee !important;
+        }
+        
+        .site-navbar .extra-info {
+          width: 100% !important;
+          max-width: 100% !important;
+        }
+        
+        .site-navbar .extra-info h3 {
+          font-size: 18px !important;
+          margin-bottom: 15px !important;
+        }
+        
+        .site-navbar .extra-info p {
+          font-size: 14px !important;
+          margin-bottom: 10px !important;
+          line-height: 1.4 !important;
+        }
+        
+        /* Prevent horizontal scroll */
+        body {
+          max-width: 100vw !important;
+          overflow-x: hidden !important;
+        }
+        
+        html {
+          max-width: 100vw !important;
+          overflow-x: hidden !important;
+        }
+      </style>
+      <div class="half d-md-flex d-block">
+        <a href="aditya-homestay.html" aria-label="View Aditya Homestay" class="image" data-aos="fade" style="background-image: url('aditya homestay/IMG-20250826-WA0001.jpg');">
+          <img src="aditya homestay/IMG-20250826-WA0001.jpg" alt="Aditya Homestay" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </a>
+        <div class="text" data-aos="fade-right" data-aos-delay="200">
+          <h2>Aditya Homestay</h2>
+          <p>Cozy stay with homely food and quick access to activities. Perfect for families and groups seeking a calm nature getaway.</p>
+          <p class="mb-1">Includes: Rafting • Boating • River Swimming • Kayaking • Zipline</p>
+          <p class="mt-3"><b>Starting at 2000/- per head</b></p>
+          <p class="mt-4">
+            <a href="aditya-homestay.html" class="btn btn-primary uppercase glow">View Details</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="half d-md-flex d-block">
+        <a href="panther-homestay.html" aria-label="View Panther Homestay" class="image order-2" data-aos="fade" style="background-image: url('panther-homestay/WhatsApp Image 2025-05-25 at 19.45.11_958e3193.jpg');">
+          <img src="panther-homestay/WhatsApp Image 2025-05-25 at 19.45.11_958e3193.jpg" alt="Panther Homestay" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </a>
+        <div class="text" data-aos="fade-left" data-aos-delay="200">
+          <h2>Panther Homestay</h2>
+          <p>Nature-facing rooms with calm surroundings and easy connectivity to adventure hubs. Ideal for couples and small groups.</p>
+          <p class="mb-1">Includes: Rafting • Boating • River Swimming • Kayaking • Zipline</p>
+          <p class="mt-3"><b>Starting at 2000/- per head</b></p>
+          <p class="mt-4">
+            <a href="panther-homestay.html" class="btn btn-primary uppercase glow">View Details</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    
+
+
+    <footer class="section footer-section">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-md-3 mb-5">
+            <ul class="list-unstyled link">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Help</a></li>
+              <li><a href="#">Rooms</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-5">
+            <ul class="list-unstyled link">
+              <li><a href="#">Our Location</a></li>
+              <li><a href="#">The Hosts</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Restaurant</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-5 pr-md-5 contact-info">
+            <p><span class="d-block">Address:</span> <span> Chennama Circle , Kulgi Road Dandeli 581325</span></p>
+            <p><span class="d-block">Phone:</span> <span> (+91) 8904704234 <br>(+91) 8277385225</span></p>
+            <p><span class="d-block">Email:</span> <span> dandeliadventuresoriginal@gmail.com</span></p>
+          </div>
+          <div class="col-md-3 mb-5">
+            <p>Sign up for our newsletter</p>
+            <form action="#" class="footer-newsletter">
+              <div class="form-group">
+                <input type="email" class="form-control" placeholder="Your email...">
+                <button type="submit" class="btn"><span class="fa fa-paper-plane"></span></button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="row bordertop pt-5">
+          <p class="col-md-6 text-left">Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved</p>
+          <p class="col-md-6 text-right social">
+            <a href="#"><span class="fa fa-tripadvisor"></span></a>
+            <a href="#"><span class="fa fa-facebook"></span></a>
+            <a href="#"><span class="fa fa-twitter"></span></a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      // Mobile menu toggle functionality - COMPLETELY REWRITTEN
+      document.addEventListener('DOMContentLoaded', function() {
+        console.log('DOM loaded, initializing menu...');
+        
+        var menuToggle = document.querySelector('.js-site-menu-toggle');
+        var navbar = document.querySelector('.js-site-navbar');
+        var closeBtn = document.querySelector('.js-close-menu');
+        var body = document.body;
+        var isMenuOpen = false;
+        
+        console.log('Menu toggle element:', menuToggle);
+        console.log('Navbar element:', navbar);
+        
+        // Force navbar to be hidden initially
+        if (navbar) {
+          navbar.style.display = 'none';
+          navbar.style.visibility = 'hidden';
+          navbar.style.opacity = '0';
+        }
+        
+        // Function to open menu
+        function openMenu() {
+          console.log('Opening menu...');
+          if (navbar) {
+            navbar.style.display = 'block';
+            navbar.style.visibility = 'visible';
+            navbar.style.opacity = '1';
+            navbar.style.position = 'fixed';
+            navbar.style.top = '0';
+            navbar.style.left = '0';
+            navbar.style.right = '0';
+            navbar.style.bottom = '0';
+            navbar.style.width = '100vw';
+            navbar.style.height = '100vh';
+            navbar.style.maxWidth = '100vw';
+            navbar.style.maxHeight = '100vh';
+            navbar.style.background = '#ffffff';
+            navbar.style.zIndex = '99999';
+            navbar.style.overflowX = 'hidden';
+            navbar.style.overflowY = 'auto';
+            navbar.style.transition = 'opacity 0.3s ease';
+            navbar.style.boxSizing = 'border-box';
+            navbar.style.padding = '0';
+            navbar.style.margin = '0';
+          }
+          if (menuToggle) {
+            menuToggle.classList.add('open');
+            menuToggle.style.display = 'none';
+          }
+          if (closeBtn) {
+            closeBtn.style.display = 'flex';
+          }
+          body.style.overflow = 'hidden';
+          body.style.maxWidth = '100vw';
+          isMenuOpen = true;
+        }
+        
+        // Function to close menu
+        function closeMenu() {
+          console.log('Closing menu...');
+          if (navbar) {
+            navbar.style.opacity = '0';
+            setTimeout(function() {
+              navbar.style.display = 'none';
+              navbar.style.visibility = 'hidden';
+            }, 300);
+          }
+          if (menuToggle) {
+            menuToggle.classList.remove('open');
+            menuToggle.style.display = 'flex';
+          }
+          if (closeBtn) {
+            closeBtn.style.display = 'none';
+          }
+          body.style.overflow = '';
+          isMenuOpen = false;
+        }
+        
+        // Add click event listener with multiple fallbacks
+        if (menuToggle) {
+          // Remove any existing event listeners
+          var newToggle = menuToggle.cloneNode(true);
+          menuToggle.parentNode.replaceChild(newToggle, menuToggle);
+          menuToggle = newToggle;
+          
+          // Add event listener
+          menuToggle.addEventListener('click', function(e) {
+            console.log('Menu clicked!');
+            e.preventDefault();
+            e.stopPropagation();
+            
+            if (isMenuOpen) {
+              closeMenu();
+            } else {
+              openMenu();
+            }
+          });
+          
+          // Also add touch event for mobile
+          menuToggle.addEventListener('touchend', function(e) {
+            console.log('Menu touched!');
+            e.preventDefault();
+            e.stopPropagation();
+            
+            if (isMenuOpen) {
+              closeMenu();
+            } else {
+              openMenu();
+            }
+          });
+        }
+        
+        // Add close button event listener
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function(e) {
+            console.log('Close button clicked!');
+            e.preventDefault();
+            e.stopPropagation();
+            closeMenu();
+          });
+        }
+        
+        // Close menu when clicking on links
+        if (navbar) {
+          var menuLinks = navbar.querySelectorAll('.menu a');
+          menuLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+              console.log('Menu link clicked, closing menu');
+              closeMenu();
+            });
+          });
+        }
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(e) {
+          if (isMenuOpen && !navbar.contains(e.target) && !menuToggle.contains(e.target) && !closeBtn.contains(e.target)) {
+            console.log('Clicked outside, closing menu');
+            closeMenu();
+          }
+        });
+        
+        // Close menu on escape key
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && isMenuOpen) {
+            console.log('Escape pressed, closing menu');
+            closeMenu();
+          }
+        });
+        
+        console.log('Menu initialization complete');
+      });
+      
+      // Parallax effect for hero
+      (function() {
+        var hero = document.querySelector('.site-hero');
+        var parallaxBg = hero.querySelector('.parallax-bg');
+        
+        function updateParallax() {
+          var scrolled = window.pageYOffset;
+          var rate = scrolled * -0.5;
+          parallaxBg.style.transform = 'translateY(' + rate + 'px)';
+        }
+        
+        // Throttle scroll events for performance
+        var ticking = false;
+        function requestTick() {
+          if (!ticking) {
+            requestAnimationFrame(updateParallax);
+            ticking = true;
+            setTimeout(function() { ticking = false; }, 16);
+          }
+        }
+        
+        window.addEventListener('scroll', requestTick);
+        
+        // Disable parallax on mobile for better performance
+        if (window.innerWidth <= 768) {
+          window.removeEventListener('scroll', requestTick);
+        }
+      })();
+    </script>
+  </body>
+  </html>
+
+
